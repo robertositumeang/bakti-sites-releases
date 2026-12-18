@@ -1,7 +1,7 @@
 {
-    "versionCode":  93,
-    "versionName":  "2.0.12",
-    "apkUrl":  "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.12/BaktiSites-v2.0.12-release.apk",
-    "changelog":  "- Perbaikan NMS Huawei iMaster MAE (topologi gis-map-open + query-nodes, alarm 1116/1117 \u0026 1105/1152/1157, MML common/tasks)\n- Perbaikan NMS ZTE uPortal (connectionState 0/1, subnetwork array, sync GPS \u0026 eNodeB ID)\n- Sinkronisasi silang data BAKTI OSS (Site ID, Site Name, eNodeB ID, Opsel ID) ke OSS Vendor, VSAT/POWER, \u0026 Detail Site\n- Diagram Topologi interaktif eNodeB, Cell, \u0026 VSAT/Backhaul pada OSS Vendor \u0026 Detail Site",
+    "versionCode":  94,
+    "versionName":  "2.0.13",
+    "apkUrl":  "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.13/BaktiSites-v2.0.13-release.apk",
+    "changelog":  "- Header \u0026 footer lebih ramping dengan tombol globe Maps terangkat di tengah\n- Satu jenis font terpadu (Plus Jakarta Sans) dengan hierarki title/subtitle/isi jelas\n- Search bar seragam 42dp di Detail Site, NMS, Maps, \u0026 VSAT/POWER; 4 tombol sumber 2 baris; label VSAT ringkas\n- Fix bug RRU Huawei (filter sub-objek RRU), fix tombol Lihat Lengkap di Detail Site (pakai Site ID), \u0026 default card NMS collapse\n- Maps: fix hitungan Site Up/Warn/Down + Floating Legend yang bisa digeser \u0026 minimize\n- Dashboard: KPI Analytic Harian/Bulanan \u0026 Rekap Ticket interaktif",
     "forceUpdate":  false
 }
