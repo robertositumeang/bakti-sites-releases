@@ -1,7 +1,7 @@
 {
-    "versionCode":  94,
-    "versionName":  "2.0.13",
-    "apkUrl":  "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.13/BaktiSites-v2.0.13-release.apk",
-    "changelog":  "- Header \u0026 footer lebih ramping dengan tombol globe Maps terangkat di tengah\n- Satu jenis font terpadu (Plus Jakarta Sans) dengan hierarki title/subtitle/isi jelas\n- Search bar seragam 42dp di Detail Site, NMS, Maps, \u0026 VSAT/POWER; 4 tombol sumber 2 baris; label VSAT ringkas\n- Fix bug RRU Huawei (filter sub-objek RRU), fix tombol Lihat Lengkap di Detail Site (pakai Site ID), \u0026 default card NMS collapse\n- Maps: fix hitungan Site Up/Warn/Down + Floating Legend yang bisa digeser \u0026 minimize\n- Dashboard: KPI Analytic Harian/Bulanan \u0026 Rekap Ticket interaktif",
+    "versionCode":  95,
+    "versionName":  "2.0.14",
+    "apkUrl":  "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.14/BaktiSites-v2.0.14-release.apk",
+    "changelog":  "- OSS Vendor: orb pencarian animatif, saran otomatis BAKTI OSS, deteksi vendor otomatis, animasi radar loading, hasil fade-in bertahap \u0026 notif tidak ditemukan dengan tombol Cari Lagi\n- Dashboard: header Ringkasan KPI/Ticket lebih ramping, posisi grafik Trend KPI merapat ke kiri, \u0026 info banner biru dihapus\n- Detail Site \u0026 VSAT/POWER: panel ajakan kosong dihapus, ditambahkan saran BAKTI OSS, radar loading modern, \u0026 animasi hasil bertahap\n- Maps: urutan Floating Legend menjadi Total Site, Site Up, Site Unmonitor, Site Down",
     "forceUpdate":  false
 }
