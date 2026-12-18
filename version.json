@@ -1,7 +1,7 @@
 {
-    "versionCode":  96,
-    "versionName":  "2.0.15",
-    "apkUrl":  "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.15/BaktiSites-v2.0.15-release.apk",
-    "changelog":  "- OSS Vendor, VSAT/POWER, \u0026 Detail Site: textarea pencarian terpusat di tengah layar dengan transisi orb-\u003etextarea lebih halus \u0026 terlihat\n- Label seragam: \u0027Search Site ID / Sitename\u0027 di bawah ikon orb \u0026 \u0027Collecting Data\u0027 saat loading (tanpa subtitle)\n- Saran site BAKTI OSS bersih tanpa label header; tombol filter Semua/VSAT/Power pada VSAT/POWER dihapus\n- Penyempurnaan pencocokan exact-token \u0026 pemilih multi-site (contoh kasus prefix MLU001)",
-    "forceUpdate":  false
+    "versionCode": 97,
+    "versionName": "2.0.16",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.16/BaktiSites-v2.0.16-release.apk",
+    "changelog": "- Pencarian site bebas data ambigu multi-site (kasus MLU001 vs MLU0011..MLU00193): hanya mengembalikan site exact & tiket site spesifik via site UUID\n- Pencocokan NMS & PRTG VSAT/Power memanfaatkan siteName + exact token serta menolak kode site asing\n- Tambah tombol batal 'x' kecil di bawah saran site untuk kembali ke posisi default orb pencarian",
+    "forceUpdate": false
 }
