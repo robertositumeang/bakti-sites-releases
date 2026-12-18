@@ -1,7 +1,7 @@
 {
-  "versionCode": 90,
-  "versionName": "2.0.9",
-  "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.9/BaktiSites-v2.0.9-release.apk",
-  "changelog": "- Auto-update notifikasi & unduhan langsung via browser\n- Package ID com.mobilebakti.sites (Signed Release)\n- Perbaikan NMS Huawei, ZTE & Fiberhome\n- Perbaikan Peta BAKTI OSS & UI Dashboard/Settings",
+  "versionCode": 91,
+  "versionName": "2.0.10",
+  "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.10/BaktiSites-v2.0.10-release.apk",
+  "changelog": "- Tombol sinkronisasi Dashboard lebih ringkas (ikon di sebelah tab Ticket)\n- Parser manifest update toleran UTF-8 BOM\n- Seluruh perbaikan NMS Huawei/ZTE/Fiberhome, Maps & Auto-Update",
   "forceUpdate": false
 }
