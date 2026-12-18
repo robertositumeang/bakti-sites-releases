@@ -1,7 +1,7 @@
 {
-  "versionCode": 91,
-  "versionName": "2.0.10",
-  "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.10/BaktiSites-v2.0.10-release.apk",
-  "changelog": "- Tombol sinkronisasi Dashboard lebih ringkas (ikon di sebelah tab Ticket)\n- Parser manifest update toleran UTF-8 BOM\n- Seluruh perbaikan NMS Huawei/ZTE/Fiberhome, Maps & Auto-Update",
+  "versionCode": 92,
+  "versionName": "2.0.11",
+  "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.11/BaktiSites-v2.0.11-release.apk",
+  "changelog": "- Perbaikan NMS Huawei (/nes parameter start & end)\n- Input URL vendor otomatis bersih menjadi <IP:Port>\n- Judul halaman OSS Vendor & Site Bakti + isolasi 1-vendor\n- Halaman Update simpel: Cek Update + download & auto-install",
   "forceUpdate": false
 }
