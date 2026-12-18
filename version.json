@@ -1,7 +1,7 @@
 {
-    "versionCode":  95,
-    "versionName":  "2.0.14",
-    "apkUrl":  "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.14/BaktiSites-v2.0.14-release.apk",
-    "changelog":  "- OSS Vendor: orb pencarian animatif, saran otomatis BAKTI OSS, deteksi vendor otomatis, animasi radar loading, hasil fade-in bertahap \u0026 notif tidak ditemukan dengan tombol Cari Lagi\n- Dashboard: header Ringkasan KPI/Ticket lebih ramping, posisi grafik Trend KPI merapat ke kiri, \u0026 info banner biru dihapus\n- Detail Site \u0026 VSAT/POWER: panel ajakan kosong dihapus, ditambahkan saran BAKTI OSS, radar loading modern, \u0026 animasi hasil bertahap\n- Maps: urutan Floating Legend menjadi Total Site, Site Up, Site Unmonitor, Site Down",
+    "versionCode":  96,
+    "versionName":  "2.0.15",
+    "apkUrl":  "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.15/BaktiSites-v2.0.15-release.apk",
+    "changelog":  "- OSS Vendor, VSAT/POWER, \u0026 Detail Site: textarea pencarian terpusat di tengah layar dengan transisi orb-\u003etextarea lebih halus \u0026 terlihat\n- Label seragam: \u0027Search Site ID / Sitename\u0027 di bawah ikon orb \u0026 \u0027Collecting Data\u0027 saat loading (tanpa subtitle)\n- Saran site BAKTI OSS bersih tanpa label header; tombol filter Semua/VSAT/Power pada VSAT/POWER dihapus\n- Penyempurnaan pencocokan exact-token \u0026 pemilih multi-site (contoh kasus prefix MLU001)",
     "forceUpdate":  false
 }
