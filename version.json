@@ -1,7 +1,7 @@
 {
-  "versionCode": 92,
-  "versionName": "2.0.11",
-  "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.11/BaktiSites-v2.0.11-release.apk",
-  "changelog": "- Perbaikan NMS Huawei (/nes parameter start & end)\n- Input URL vendor otomatis bersih menjadi <IP:Port>\n- Judul halaman OSS Vendor & Site Bakti + isolasi 1-vendor\n- Halaman Update simpel: Cek Update + download & auto-install",
-  "forceUpdate": false
+    "versionCode":  93,
+    "versionName":  "2.0.12",
+    "apkUrl":  "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.12/BaktiSites-v2.0.12-release.apk",
+    "changelog":  "- Perbaikan NMS Huawei iMaster MAE (topologi gis-map-open + query-nodes, alarm 1116/1117 \u0026 1105/1152/1157, MML common/tasks)\n- Perbaikan NMS ZTE uPortal (connectionState 0/1, subnetwork array, sync GPS \u0026 eNodeB ID)\n- Sinkronisasi silang data BAKTI OSS (Site ID, Site Name, eNodeB ID, Opsel ID) ke OSS Vendor, VSAT/POWER, \u0026 Detail Site\n- Diagram Topologi interaktif eNodeB, Cell, \u0026 VSAT/Backhaul pada OSS Vendor \u0026 Detail Site",
+    "forceUpdate":  false
 }
