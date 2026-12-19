@@ -1,7 +1,7 @@
 {
-    "versionCode": 97,
-    "versionName": "2.0.16",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.16/BaktiSites-v2.0.16-release.apk",
-    "changelog": "- Pencarian site bebas data ambigu multi-site (kasus MLU001 vs MLU0011..MLU00193): hanya mengembalikan site exact & tiket site spesifik via site UUID\n- Pencocokan NMS & PRTG VSAT/Power memanfaatkan siteName + exact token serta menolak kode site asing\n- Tambah tombol batal 'x' kecil di bawah saran site untuk kembali ke posisi default orb pencarian",
+    "versionCode": 98,
+    "versionName": "2.0.17",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.17/BaktiSites-v2.0.17-release.apk",
+    "changelog": "- Sinkronisasi status Site Up / Site Unmonitor / Site Down antara Dashboard (Kondisi Site BAKTI) dan Maps (Legend Site)\n- Status NMS NE (jika VPN aktif) ditampilkan sebagai info diagnostik di popup pin tanpa menimpa kategori Unmonitor/Up dari BAKTI OSS",
     "forceUpdate": false
 }
