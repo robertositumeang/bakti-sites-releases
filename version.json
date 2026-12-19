@@ -1,7 +1,7 @@
 {
-    "versionCode": 99,
-    "versionName": "2.0.18",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.18/BaktiSites-v2.0.18-release.apk",
-    "changelog": "- Peningkatan motion & animasi transisi-in / transisi-out menyeluruh: transisi tab utama & sub-tab terarah, animasi bottom bar & globe Maps, pulsing live dot header, roll-up angka statistik, search card adaptif pada Maps, serta popup/expand/collapse yang halus di semua halaman",
+    "versionCode": 100,
+    "versionName": "2.0.19",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.19/BaktiSites-v2.0.19-release.apk",
+    "changelog": "- Upgrade visual modern & futuristik: palet Aerospace Obsidian Dark & Crisp Daylight, grid HUD latar belakang dengan pendaran cyan-biru, orb scanner holografik 2-cincin berputar, border gradien frosted card, indikator garis tab atas & tombol globe Maps bercahaya, serta framing HUD KPI Dashboard, Login, dan Legend Maps",
     "forceUpdate": false
 }
