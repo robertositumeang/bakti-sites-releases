@@ -1,7 +1,7 @@
 {
-    "versionCode": 100,
-    "versionName": "2.0.19",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.19/BaktiSites-v2.0.19-release.apk",
-    "changelog": "- Upgrade visual modern & futuristik: palet Aerospace Obsidian Dark & Crisp Daylight, grid HUD latar belakang dengan pendaran cyan-biru, orb scanner holografik 2-cincin berputar, border gradien frosted card, indikator garis tab atas & tombol globe Maps bercahaya, serta framing HUD KPI Dashboard, Login, dan Legend Maps",
+    "versionCode": 101,
+    "versionName": "2.0.20",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.20/BaktiSites-v2.0.20-release.apk",
+    "changelog": "- Dashboard Overview Global saat masuk halaman NMS (OSS Vendor) & VSAT/POWER: ringkasan total NE/Online/Disconnected, breakdown server & vendor aktif, split metric VSAT vs Power, serta daftar NE bermasalah & alarm sensor/power aktif\n- Responsif & Gestureable: Pull-to-Refresh, Draggable Floating Search Orb, Swipe-Right untuk buka detail site/alarm, Swipe-Down menutup Spotlight search, filter chip adaptif, dan grid 2-kolom untuk layar lebar/tablet",
     "forceUpdate": false
 }
