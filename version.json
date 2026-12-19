@@ -1,7 +1,7 @@
 {
-    "versionCode": 105,
-    "versionName": "2.1.2",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.2/BaktiSites-v2.1.2-release.apk",
-    "changelog": "- KPI Analytic per Konsorsium: default ke Akumulasi Bulanan dengan data real Lat S1-C VSAT & Lat MW + pengayaan Site Up/Avail >=95%, serta menghilangkan kotak 0/total kosong\n- Grafik Trend KPI: perbaikan gestur ketuk & geser (scrubbing) horizontal agar tidak terpotong scroll halaman\n- Analisis Site (RCA Hint): hapus notice Mirroring Delay dan perbaiki logika RCA ketika NMS = N/A (termasuk blackout Power + VSAT seperti PAP1071 agar akurat menjadi Gangguan Daya, bukan Normal)\n- NMS & VSAT/Power: default collapse Server Monitoring pada VSAT/Power, hapus teks 'Ketuk / geser kanan...', tambah pagination 20 item/halaman + tombol Ke Atas + klik alarm langsung membuka tabel detail kolom vertikal\n- Watchdog Lonjakan Alarm: khusus NMS Vendor (tanpa PRTG VSAT/Power) untuk >10 site berbeda yang mengalami alarm Down Major/Critical secara bersamaan dalam jendela <= 2 menit",
+    "versionCode": 106,
+    "versionName": "2.1.3",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.3/BaktiSites-v2.1.3-release.apk",
+    "changelog": "- Rute In-App Maps: perbaikan perhitungan estimasi durasi Jalan Kaki agar terpisah akurat dari rute Mobil (~4,5 km/jam dibanding kecepatan berkendara OSRM)\n- Navigasi & Loading Lock: tambah indikator loading animasi serta kunci tombol mode transport selama perhitungan rute berlangsung untuk mencegah hasil ganda/ambigu\n- Auto-Hide Pin & Label Destinasi: sembunyikan otomatis pin site lain saat rute aktif dan tampilkan permanen label Site ID + Nama Site tujuan meskipun peta dalam mode zoom jauh",
     "forceUpdate": false
 }
