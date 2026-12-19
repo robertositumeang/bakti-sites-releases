@@ -1,7 +1,7 @@
 {
-    "versionCode": 104,
-    "versionName": "2.1.1",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.1/BaktiSites-v2.1.1-release.apk",
-    "changelog": "- Perbaikan klik pin site pada Peta (dedicated siteMarkersPane z-index tinggi, pointer-events: none pada layer referensi, toleransi sentuh canvas 16px, serta fallback spasial 28px untuk tap yang presisi)\n- Menampilkan label floating Site ID & Sitename otomatis di atas pin saat peta diperbesar (zoom >= 11 untuk Site ID, zoom >= 12 untuk Site ID + Sitename)\n- Perbaikan angka VSAT (PRTG) 0 Up & jumlah sensor PRTG yang terpotong: menambahkan fallback query api/table.json (treesize status Up=3, Down=5/13/14, Warn=4/10) bila api/getstatus.json tidak mengembalikan UpSens",
+    "versionCode": 105,
+    "versionName": "2.1.2",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.2/BaktiSites-v2.1.2-release.apk",
+    "changelog": "- KPI Analytic per Konsorsium: default ke Akumulasi Bulanan dengan data real Lat S1-C VSAT & Lat MW + pengayaan Site Up/Avail >=95%, serta menghilangkan kotak 0/total kosong\n- Grafik Trend KPI: perbaikan gestur ketuk & geser (scrubbing) horizontal agar tidak terpotong scroll halaman\n- Analisis Site (RCA Hint): hapus notice Mirroring Delay dan perbaiki logika RCA ketika NMS = N/A (termasuk blackout Power + VSAT seperti PAP1071 agar akurat menjadi Gangguan Daya, bukan Normal)\n- NMS & VSAT/Power: default collapse Server Monitoring pada VSAT/Power, hapus teks 'Ketuk / geser kanan...', tambah pagination 20 item/halaman + tombol Ke Atas + klik alarm langsung membuka tabel detail kolom vertikal\n- Watchdog Lonjakan Alarm: khusus NMS Vendor (tanpa PRTG VSAT/Power) untuk >10 site berbeda yang mengalami alarm Down Major/Critical secara bersamaan dalam jendela <= 2 menit",
     "forceUpdate": false
 }
