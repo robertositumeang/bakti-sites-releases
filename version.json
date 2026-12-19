@@ -1,7 +1,7 @@
 {
-    "versionCode": 98,
-    "versionName": "2.0.17",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.17/BaktiSites-v2.0.17-release.apk",
-    "changelog": "- Sinkronisasi status Site Up / Site Unmonitor / Site Down antara Dashboard (Kondisi Site BAKTI) dan Maps (Legend Site)\n- Status NMS NE (jika VPN aktif) ditampilkan sebagai info diagnostik di popup pin tanpa menimpa kategori Unmonitor/Up dari BAKTI OSS",
+    "versionCode": 99,
+    "versionName": "2.0.18",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.18/BaktiSites-v2.0.18-release.apk",
+    "changelog": "- Peningkatan motion & animasi transisi-in / transisi-out menyeluruh: transisi tab utama & sub-tab terarah, animasi bottom bar & globe Maps, pulsing live dot header, roll-up angka statistik, search card adaptif pada Maps, serta popup/expand/collapse yang halus di semua halaman",
     "forceUpdate": false
 }
