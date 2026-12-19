@@ -1,7 +1,7 @@
 {
-    "versionCode": 102,
-    "versionName": "2.0.21",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.0.21/BaktiSites-v2.0.21-release.apk",
-    "changelog": "- Peningkatan motion & UI level produk flagship: transisi shared-axis antarlaman (NavHost slide + scale + parallax), CircularTelemetryGauge animasi pada Dashboard KPI, NMS & VSAT/Power, HolographicGlassCard berborder gradien, efek tekan spring (bouncyPressScale), animasi bertahap (StaggeredFadeInBlock) pada overview & grafik, transisi arah pada tab Pengaturan & Vendor, serta perbaikan teks tab Fiberhome agar utuh",
+    "versionCode": 103,
+    "versionName": "2.1.0",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.0/BaktiSites-v2.1.0-release.apk",
+    "changelog": "- Peta Interaktif: toggle pin Legend Site (Up/Unmonitor/Down) tanpa menyembunyikan panel legend, Ring Radius Tetangga (10 km / 25 km), Radar Site Terdekat berbasis GPS (Motor, Mobil, Jalan Kaki), dan Rute Navigasi In-App langsung di aplikasi (OSRM + garis bantu offline)\n- Halaman Baru & Diagnostik: Bandingkan 2 Site berdampingan, Analisis Site (RCA Hint) dari menu Profil dengan prioritas real-time vendor & catatan sinkronisasi BAKTI OSS ±2 jam\n- Pencarian & Tiket: Voice Search Bahasa Indonesia, riwayat Last Search (hingga 6 site), kartu Ticket ringkas dengan badge SLA aging + filter Kritis >12j + popup detail ticket\n- Detail Site & Alarm: Quick Share laporan HD PNG sesuai tema aplikasi & salin teks, serta Background Watchdog Alarm yang hanya mengirim notifikasi jika lonjakan alarm vendor > 10",
     "forceUpdate": false
 }
