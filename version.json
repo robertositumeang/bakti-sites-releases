@@ -1,7 +1,7 @@
 {
-    "versionCode": 110,
-    "versionName": "2.1.7",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.7/BaktiSites-v2.1.7-release.apk",
-    "changelog": "### Optimasi Kecepatan Rute Peta\n- Perhitungan Rute Jauh Lebih Cepat: mengganti payload OSRM menjadi simplified + pembatasan titik polyline agar unduhan & render peta berjalan jauh lebih ringan.\n- Pergantian Moda Instan (0 ms): berpindah antara Sepeda Motor, Mobil, dan Jalan Kaki di rute aktif kini langsung memperbarui estimasi tanpa memanggil server ulang.\n- Penjagaan Timeout Ketat & Lintas Pulau: rute antar-pulau >1.200 km otomatis memakai lintasan Kompas instan dan timeout OSRM dibatasi maksimal 3 detik (IPv4-first DNS + cache rute) agar tidak menggantung di dalam VPN.",
+    "versionCode": 111,
+    "versionName": "2.1.8",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.8/BaktiSites-v2.1.8-release.apk",
+    "changelog": "### Perbaikan Rute OSRM Jarak Jauh & Stabilitas OSS Vendor\n- Rute Jalan OSRM Kembali Aktif untuk Semua Jarak: menghapus batas 1.200 km serta memakai mode ringan (`steps=false`) untuk rute jarak jauh (>250 km) dengan penyusunan langkah navigasi otomatis, sehingga rute antar-pulau kini terbuka dalam ~1 detik lengkap dengan garis jalan/ferry.\n- Pratinjau Kompas Progresif (0 ms): jarak & estimasi waktu langsung tampil instan sementara jalur OSRM dimuat di latar belakang tanpa memblokir layar.\n- Perbaikan Loading Terhenti di OSS Vendor & VSAT/Power: menambahkan batas timeout per-server agar satu server OMC/PRTG yang lambat tidak menahan seluruh ringkasan, serta panel status & tombol muat ulang saat server belum dikonfigurasi.",
     "forceUpdate": false
 }
