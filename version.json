@@ -1,7 +1,7 @@
 {
-    "versionCode": 111,
-    "versionName": "2.1.8",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.8/BaktiSites-v2.1.8-release.apk",
-    "changelog": "### Perbaikan Rute OSRM Jarak Jauh & Stabilitas OSS Vendor\n- Rute Jalan OSRM Kembali Aktif untuk Semua Jarak: menghapus batas 1.200 km serta memakai mode ringan (`steps=false`) untuk rute jarak jauh (>250 km) dengan penyusunan langkah navigasi otomatis, sehingga rute antar-pulau kini terbuka dalam ~1 detik lengkap dengan garis jalan/ferry.\n- Pratinjau Kompas Progresif (0 ms): jarak & estimasi waktu langsung tampil instan sementara jalur OSRM dimuat di latar belakang tanpa memblokir layar.\n- Perbaikan Loading Terhenti di OSS Vendor & VSAT/Power: menambahkan batas timeout per-server agar satu server OMC/PRTG yang lambat tidak menahan seluruh ringkasan, serta panel status & tombol muat ulang saat server belum dikonfigurasi.",
+    "versionCode": 112,
+    "versionName": "2.1.9",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.9/BaktiSites-v2.1.9-release.apk",
+    "changelog": "### Perbaikan Tata Letak Loading & Bagikan HD RCA Hint\n- Perataan Tengah Kartu Loading: menyelaraskan indikator radar dan teks loading (`ModernRadarLoadingCard`) agar selalu tepat di tengah kartu pada halaman OSS Vendor, VSAT/Power, Detail Site, dan RCA Hint.\n- Perbaikan Crash `Bagikan HD`: memperbaiki pola timestamp `SimpleDateFormat` (`'WIB'`), membungkus pembuatan bitmap dalam pelindung error (`runCatching`), dan melengkapi flag akses URI sehingga bagikan laporan gambar HD di RCA Hint berjalan lancar tanpa keluar dari aplikasi.",
     "forceUpdate": false
 }
