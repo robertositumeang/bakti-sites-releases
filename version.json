@@ -1,7 +1,7 @@
 {
-    "versionCode": 106,
-    "versionName": "2.1.3",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.3/BaktiSites-v2.1.3-release.apk",
-    "changelog": "- Rute In-App Maps: perbaikan perhitungan estimasi durasi Jalan Kaki agar terpisah akurat dari rute Mobil (~4,5 km/jam dibanding kecepatan berkendara OSRM)\n- Navigasi & Loading Lock: tambah indikator loading animasi serta kunci tombol mode transport selama perhitungan rute berlangsung untuk mencegah hasil ganda/ambigu\n- Auto-Hide Pin & Label Destinasi: sembunyikan otomatis pin site lain saat rute aktif dan tampilkan permanen label Site ID + Nama Site tujuan meskipun peta dalam mode zoom jauh",
+    "versionCode": 107,
+    "versionName": "2.1.4",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.4/BaktiSites-v2.1.4-release.apk",
+    "changelog": "- Maps Turn-by-Turn: tambah tombol Start navigasi berbasis langkah OSRM dengan ikon belok kanan/kiri, jarak manuver, kontrol langkah & auto-hide kartu agar rute tetap luas\n- Alarm Grouping (NMS & VSAT/Power): pengelompokan alarm & NE Disconnected per Site ID / Sitename dengan tombol langsung ke Detail Site baik dari header grup maupun tabel detail alarm\n- Dashboard Konsorsium Mingguan: tambah mode Mingguan (7 hari terakhir) melengkapi Harian & Bulanan pada KPI Analytic per Konsorsium\n- RCA Hint & Site ID Highlight: badge status SITE UP / SITE DOWN lebih menonjol di atas kartu RCA serta warna khusus aksen cyan-cobalt untuk seluruh kode Site ID\n- Landscape & Animasi Loading: pemusatan animasi Memuat Ringkasan/Collecting Data, NavigationRail 5 tab tanpa terpotong di Landscape, retensi state rotasi layar & padding antar kartu lebih rapat",
     "forceUpdate": false
 }
