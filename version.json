@@ -1,7 +1,7 @@
 {
-    "versionCode": 107,
-    "versionName": "2.1.4",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.4/BaktiSites-v2.1.4-release.apk",
-    "changelog": "- Maps Turn-by-Turn: tambah tombol Start navigasi berbasis langkah OSRM dengan ikon belok kanan/kiri, jarak manuver, kontrol langkah & auto-hide kartu agar rute tetap luas\n- Alarm Grouping (NMS & VSAT/Power): pengelompokan alarm & NE Disconnected per Site ID / Sitename dengan tombol langsung ke Detail Site baik dari header grup maupun tabel detail alarm\n- Dashboard Konsorsium Mingguan: tambah mode Mingguan (7 hari terakhir) melengkapi Harian & Bulanan pada KPI Analytic per Konsorsium\n- RCA Hint & Site ID Highlight: badge status SITE UP / SITE DOWN lebih menonjol di atas kartu RCA serta warna khusus aksen cyan-cobalt untuk seluruh kode Site ID\n- Landscape & Animasi Loading: pemusatan animasi Memuat Ringkasan/Collecting Data, NavigationRail 5 tab tanpa terpotong di Landscape, retensi state rotasi layar & padding antar kartu lebih rapat",
+    "versionCode": 108,
+    "versionName": "2.1.5",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.5/BaktiSites-v2.1.5-release.apk",
+    "changelog": "- Maps Panel Terpadu: menggabungkan 2 panel bawah (Kartu Site Terpilih + Kartu Navigasi Rute) menjadi 1 panel tunggal adaptif dengan animasi morph halus\n- Bebas Duplikasi & Lebih Lega: judul Site ID/Sitename tampil 1x, tombol Start/Stop & tutup (X) terintegrasi di header, serta pemilih Sepeda Motor/Mobil/Jalan Kaki + pintasan Bandingkan/Detail Site menyatu rapi di Portrait & Landscape",
     "forceUpdate": false
 }
