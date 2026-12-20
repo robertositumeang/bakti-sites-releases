@@ -1,7 +1,7 @@
 {
-    "versionCode": 108,
-    "versionName": "2.1.5",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.5/BaktiSites-v2.1.5-release.apk",
-    "changelog": "- Maps Panel Terpadu: menggabungkan 2 panel bawah (Kartu Site Terpilih + Kartu Navigasi Rute) menjadi 1 panel tunggal adaptif dengan animasi morph halus\n- Bebas Duplikasi & Lebih Lega: judul Site ID/Sitename tampil 1x, tombol Start/Stop & tutup (X) terintegrasi di header, serta pemilih Sepeda Motor/Mobil/Jalan Kaki + pintasan Bandingkan/Detail Site menyatu rapi di Portrait & Landscape",
+    "versionCode": 109,
+    "versionName": "2.1.6",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.6/BaktiSites-v2.1.6-release.apk",
+    "changelog": "### Peta & Navigasi Site\n- Tombol Pencarian Peta: ikon kaca pembesar holografik ringkas di sudut kanan atas sejajar tombol Terdekat.\n- Panel Legend Fixed & Ramping: menempel tetap di sudut kiri atas, menampilkan pill Radius Off/10k/25k secara utuh, dan otomatis collapse saat Rute In-App dimulai.\n\n### Peningkatan UI/UX Mode Landscape\n- Menu Navigasi Kiri Rapat Tepi: panel rail kiri dan header membentang edge-to-edge tanpa celah cutout kamera maupun label terpotong.\n- Tata Letak Multi-Kolom Adaptif: Dashboard (Trend KPI berdampingan Kondisi Site & Grid Ticket 2 kolom), OSS Vendor dan VSAT/Power (split-pane kiri-kanan), serta Detail Site (4 tombol sumber sebaris).\n- Catatan Rilis Terstruktur: format pembaruan tersusun rapi per kategori di dialog update maupun halaman Setting Update.",
     "forceUpdate": false
 }
