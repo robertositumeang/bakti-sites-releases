@@ -1,7 +1,7 @@
 {
-    "versionCode": 112,
-    "versionName": "2.1.9",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.9/BaktiSites-v2.1.9-release.apk",
-    "changelog": "### Perbaikan Tata Letak Loading & Bagikan HD RCA Hint\n- Perataan Tengah Kartu Loading: menyelaraskan indikator radar dan teks loading (`ModernRadarLoadingCard`) agar selalu tepat di tengah kartu pada halaman OSS Vendor, VSAT/Power, Detail Site, dan RCA Hint.\n- Perbaikan Crash `Bagikan HD`: memperbaiki pola timestamp `SimpleDateFormat` (`'WIB'`), membungkus pembuatan bitmap dalam pelindung error (`runCatching`), dan melengkapi flag akses URI sehingga bagikan laporan gambar HD di RCA Hint berjalan lancar tanpa keluar dari aplikasi.",
+    "versionCode": 113,
+    "versionName": "2.1.10",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.10/BaktiSites-v2.1.10-release.apk",
+    "changelog": "### Perbaikan Akurasi Garis Rute OSRM Mengikuti Jalan\n- Detail Jalan Penuh (`overview=full` + `polyline5`): mengganti geometri rute jarak jauh agar memuat lekukan jalan penuh setelah pratinjau cepat tampil, sehingga jalur biru mengikuti jalan raya & tikungan sekitar tanpa memotong bangunan.\n- Penyederhanaan Adaptif (2.400 Titik): menjaga 100% titik tikungan di awal (`~10 km`) dan akhir (`~8 km`) dengan Ramer-Douglas-Peucker pada ruas antarkota dan `smoothFactor: 0.35`.\n- Navigasi Belok Jalan Lokal: tombol `Start` kini menampilkan belokan nyata di jalan awal (`Belok kanan/kiri`) alih-alih garis lurus puluhan kilometer.",
     "forceUpdate": false
 }
