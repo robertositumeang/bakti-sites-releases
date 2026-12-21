@@ -1,7 +1,7 @@
 {
-    "versionCode": 113,
-    "versionName": "2.1.10",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.10/BaktiSites-v2.1.10-release.apk",
-    "changelog": "### Perbaikan Akurasi Garis Rute OSRM Mengikuti Jalan\n- Detail Jalan Penuh (`overview=full` + `polyline5`): mengganti geometri rute jarak jauh agar memuat lekukan jalan penuh setelah pratinjau cepat tampil, sehingga jalur biru mengikuti jalan raya & tikungan sekitar tanpa memotong bangunan.\n- Penyederhanaan Adaptif (2.400 Titik): menjaga 100% titik tikungan di awal (`~10 km`) dan akhir (`~8 km`) dengan Ramer-Douglas-Peucker pada ruas antarkota dan `smoothFactor: 0.35`.\n- Navigasi Belok Jalan Lokal: tombol `Start` kini menampilkan belokan nyata di jalan awal (`Belok kanan/kiri`) alih-alih garis lurus puluhan kilometer.",
+    "versionCode": 114,
+    "versionName": "2.1.11",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.11/BaktiSites-v2.1.11-release.apk",
+    "changelog": "### Tombol Cek RCA 1-Tap di Seluruh Layar Monitoring\n- Dashboard Triage Site Down / Unmonitor: Tile `Site DOWN ▾` dan `Unmonitor ▾` kini dapat diklik untuk membuka daftar pencarian site bermasalah dengan tombol **Cek RCA** dan **Detail Site**, plus tombol **Cek RCA** di modal detail tiket.\n- OSS Vendor (NMS) & VSAT/POWER: tombol **RCA** hadir di setiap grup site daftar alarm / NE Disconnected serta di modal rincian alarm.\n- Peta Site Bakti & Detail Site: tombol **RCA** muncul di kartu info site bermasalah pada Maps dan di baris aksi utama Detail Site.",
     "forceUpdate": false
 }
