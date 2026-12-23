@@ -1,7 +1,7 @@
 {
-    "versionCode": 117,
-    "versionName": "2.1.14",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.14/BaktiSites-v2.1.14-release.apk",
-    "changelog": "### Penyempurnaan Tempo Animasi Pembukaan & Login (v2.1.14)\n- **Tempo Splash & Curved Arc Retract Lebih Jelas**: Tahanan splash gelap `BAKTI SITES` (`950ms`) dengan efek denyut logo lalu penyusutan tirai lengkung ke atas diperpanjang (`1250ms`, kurva lebih dalam dan tetap pekat hingga `84%`) disusul kemunculan form login secara berurutan agar gerakan pembukaan aplikasi terbaca jelas.\n- **Tempo Morphing Login & Radial Reveal Lebih Halus**: Transisi tombol **Masuk** menjadi kapsul 3 titik cyan (`580ms`, tampil minimal `1050ms`) dan animasi *radial expand* menuju Dashboard (`700ms`) dibuat lebih mantap—termasuk dukungan animasi masuk halus bagi akun yang langsung auto-login.",
+    "versionCode": 118,
+    "versionName": "2.1.15",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.15/BaktiSites-v2.1.15-release.apk",
+    "changelog": "### Diagnostik Koneksi 1-Tap, Quick Jump Universal & Wizard Konsorsium (v2.1.15)\n- **Diagnostik Koneksi 1-Tap (`Cek Kesehatan Koneksi`)**: Tersedia di menu Profil & tab **Koneksi** Pengaturan; menguji berurutan jalur **Internet → SSL-VPN → `baktioss.id` → tiap server NMS & PRTG aktif** lengkap dengan latensi (`ms`), kesimpulan akar kendala, dan tombol salin laporan.\n- **Pencarian Universal (`Quick Jump`) di Top Bar**: Ikon cari cepat di top bar seluruh halaman; ketik atau pilih Site ID / Sitename untuk langsung melompat ke **Detail Site**, **Maps** (otomatis fokus pin), **Cek RCA**, atau **OSS Vendor**.\n- **Wizard Pengaturan Awal Konsorsium**: Otomatis memandu pengguna baru (atau dapat dibuka kapan saja dari Profil) dalam 3 langkah ringkas: **1. Setup SSL-VPN → 2. Pilih & Isi Vendor (Huawei / ZTE / Fiberhome) → 3. Uji Koneksi End-to-End**.",
     "forceUpdate": false
 }
