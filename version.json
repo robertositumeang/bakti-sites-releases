@@ -1,7 +1,7 @@
 {
-    "versionCode": 116,
-    "versionName": "2.1.13",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.13/BaktiSites-v2.1.13-release.apk",
-    "changelog": "### Pembaruan UI Motion & Sistem Spacing (v2.1.13)\n- **Animasi Pembukaan Aplikasi & Login**: Tirai splash gelap (`#070B12` konsisten sejak splash Android 12+) menyusut ke atas membentuk kurva lengkung (*curved arc reveal*) menuju hero banner `Bakti Sites`, tombol **Masuk** bermorfosis menjadi kapsul dengan animasi 3 titik bergelombang, serta transisi radial expand menuju Dashboard.\n- **Standarisasi Sistem Spacing `8 / 16 / 24`**: Menerapkan token `LinduSpacing` (`8dp` antar-item dalam grup, `16dp` margin tunggal & equal card padding keempat sisi, serta tinggi tombol minimal `48dp` agar nyaman disentuh) di halaman Login, Dashboard, OSS Vendor, VSAT & Power, Detail Site, Analisis RCA, dan Pengaturan.",
+    "versionCode": 117,
+    "versionName": "2.1.14",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.14/BaktiSites-v2.1.14-release.apk",
+    "changelog": "### Penyempurnaan Tempo Animasi Pembukaan & Login (v2.1.14)\n- **Tempo Splash & Curved Arc Retract Lebih Jelas**: Tahanan splash gelap `BAKTI SITES` (`950ms`) dengan efek denyut logo lalu penyusutan tirai lengkung ke atas diperpanjang (`1250ms`, kurva lebih dalam dan tetap pekat hingga `84%`) disusul kemunculan form login secara berurutan agar gerakan pembukaan aplikasi terbaca jelas.\n- **Tempo Morphing Login & Radial Reveal Lebih Halus**: Transisi tombol **Masuk** menjadi kapsul 3 titik cyan (`580ms`, tampil minimal `1050ms`) dan animasi *radial expand* menuju Dashboard (`700ms`) dibuat lebih mantap—termasuk dukungan animasi masuk halus bagi akun yang langsung auto-login.",
     "forceUpdate": false
 }
