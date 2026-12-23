@@ -1,7 +1,7 @@
 {
-    "versionCode": 115,
-    "versionName": "2.1.12",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.12/BaktiSites-v2.1.12-release.apk",
-    "changelog": "### Pembaruan Keamanan & Hardening Aplikasi (v2.1.12)\n- **Enkripsi Penyimpanan Kredensial & Nonaktif Cloud Backup**: Kata sandi login BAKTI OSS, kredensial VPN, dan cache sesi kini dienkripsi melalui `AndroidKeyStore` AES-GCM (`SecretCrypto`), serta `android:allowBackup` dinonaktifkan agar data lokal tidak ikut dicadangkan ke cloud.\n- **Proteksi URL, WebView, & OTA HTTPS**: Validasi alamat endpoint melalui `SecurityGuard` memblokir skema tidak aman/host metadata dan mencegah kebocoran kredensial HTTP pada jaringan publik (IP VPN/CGNAT internal tetap didukung), membatasi `WebView` dari akses berkas/konten lokal serta injeksi kredensial lintas-host, dan mewajibkan `https://` untuk pemeriksaan serta unduhan pembaruan APK.\n- **Obfuskasi R8 & Penyusutan Resource**: Build rilis kini mengaktifkan R8 (`minifyEnabled` & `shrinkResources`) dengan ukuran APK sekitar 5,07 MB (turun dari ~16,6 MB).\n- **Redaksi Error & Log + Pembaruan Dependensi**: Pesan kesalahan jaringan/PRTG/NMS menyaring `passhash`, `password`, `token`, dan `Bearer` secara otomatis; pustaka `OkHttp` diperbarui ke `4.12.1` dan `Jsoup` ke `1.24.1`.",
+    "versionCode": 116,
+    "versionName": "2.1.13",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.13/BaktiSites-v2.1.13-release.apk",
+    "changelog": "### Pembaruan UI Motion & Sistem Spacing (v2.1.13)\n- **Animasi Pembukaan Aplikasi & Login**: Tirai splash gelap (`#070B12` konsisten sejak splash Android 12+) menyusut ke atas membentuk kurva lengkung (*curved arc reveal*) menuju hero banner `Bakti Sites`, tombol **Masuk** bermorfosis menjadi kapsul dengan animasi 3 titik bergelombang, serta transisi radial expand menuju Dashboard.\n- **Standarisasi Sistem Spacing `8 / 16 / 24`**: Menerapkan token `LinduSpacing` (`8dp` antar-item dalam grup, `16dp` margin tunggal & equal card padding keempat sisi, serta tinggi tombol minimal `48dp` agar nyaman disentuh) di halaman Login, Dashboard, OSS Vendor, VSAT & Power, Detail Site, Analisis RCA, dan Pengaturan.",
     "forceUpdate": false
 }
