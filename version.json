@@ -1,7 +1,7 @@
 {
-    "versionCode": 118,
-    "versionName": "2.1.15",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.15/BaktiSites-v2.1.15-release.apk",
-    "changelog": "### Diagnostik Koneksi 1-Tap, Quick Jump Universal & Wizard Konsorsium (v2.1.15)\n- **Diagnostik Koneksi 1-Tap (`Cek Kesehatan Koneksi`)**: Tersedia di menu Profil & tab **Koneksi** Pengaturan; menguji berurutan jalur **Internet → SSL-VPN → `baktioss.id` → tiap server NMS & PRTG aktif** lengkap dengan latensi (`ms`), kesimpulan akar kendala, dan tombol salin laporan.\n- **Pencarian Universal (`Quick Jump`) di Top Bar**: Ikon cari cepat di top bar seluruh halaman; ketik atau pilih Site ID / Sitename untuk langsung melompat ke **Detail Site**, **Maps** (otomatis fokus pin), **Cek RCA**, atau **OSS Vendor**.\n- **Wizard Pengaturan Awal Konsorsium**: Otomatis memandu pengguna baru (atau dapat dibuka kapan saja dari Profil) dalam 3 langkah ringkas: **1. Setup SSL-VPN → 2. Pilih & Isi Vendor (Huawei / ZTE / Fiberhome) → 3. Uji Koneksi End-to-End**.",
+    "versionCode": 119,
+    "versionName": "2.1.16",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.16/BaktiSites-v2.1.16-release.apk",
+    "changelog": "### Pemantauan Instalasi & Penggunaan via Firebase Analytics (v2.1.16)\n- **Integrasi Firebase Analytics (`com.mobilebakti.sites`)**: Mengaktifkan pelacakan jumlah perangkat terpasang/aktif, adopsi versi aplikasi, dan distribusi model HP secara resmi di Firebase Console.\n- **Pelacakan Aman & Bebas PII (`AppAnalytics`)**: Hanya mengirim metrik aman (`app_variant`, `app_version`, `has_bakti_session`, `screen_view`, login method, dan status cek update) — seluruh username, password, URL, alamat IP, dan token disanitasi dan tidak pernah dikirim.\n- **Kompatibilitas Build Release**: Pin `androidx.fragment:fragment:1.5.4` & `firebase-bom:33.16.0` agar bersih di `lintVitalRelease` dan R8.",
     "forceUpdate": false
 }
