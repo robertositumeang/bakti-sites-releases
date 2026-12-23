@@ -1,7 +1,7 @@
 {
-    "versionCode": 119,
-    "versionName": "2.1.16",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.16/BaktiSites-v2.1.16-release.apk",
-    "changelog": "### Pembaruan Bakti Sites (v2.1.16)\n- **Kompatibilitas Build Release**: Peningkatan kompatibilitas dan stabilitas build release aplikasi.",
+    "versionCode": 120,
+    "versionName": "2.1.17",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.17/BaktiSites-v2.1.17-release.apk",
+    "changelog": "### Pembaruan Bakti Sites (v2.1.17)\n- **Tampilan Login Lebih Ringkas & Privat**: Panel `SSL-VPN` tidak lagi menampilkan IP Address maupun username, dengan status koneksi `Connected` / `Disconnected`.\n- **Form Login Lebih Bersih**: Menghapus subtitle portal dan panel `Portal BAKTI OSS` agar pengguna fokus pada login dan koneksi VPN.",
     "forceUpdate": false
 }
