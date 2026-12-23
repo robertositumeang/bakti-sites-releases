@@ -2,6 +2,6 @@
     "versionCode": 119,
     "versionName": "2.1.16",
     "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.16/BaktiSites-v2.1.16-release.apk",
-    "changelog": "### Pemantauan Instalasi & Penggunaan via Firebase Analytics (v2.1.16)\n- **Integrasi Firebase Analytics (`com.mobilebakti.sites`)**: Mengaktifkan pelacakan jumlah perangkat terpasang/aktif, adopsi versi aplikasi, dan distribusi model HP secara resmi di Firebase Console.\n- **Pelacakan Aman & Bebas PII (`AppAnalytics`)**: Hanya mengirim metrik aman (`app_variant`, `app_version`, `has_bakti_session`, `screen_view`, login method, dan status cek update) — seluruh username, password, URL, alamat IP, dan token disanitasi dan tidak pernah dikirim.\n- **Kompatibilitas Build Release**: Pin `androidx.fragment:fragment:1.5.4` & `firebase-bom:33.16.0` agar bersih di `lintVitalRelease` dan R8.",
+    "changelog": "### Pembaruan Bakti Sites (v2.1.16)\n- **Kompatibilitas Build Release**: Peningkatan kompatibilitas dan stabilitas build release aplikasi.",
     "forceUpdate": false
 }
