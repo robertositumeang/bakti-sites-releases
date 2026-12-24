@@ -1,7 +1,7 @@
 {
-    "versionCode": 121,
-    "versionName": "2.1.18",
-    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.18/BaktiSites-v2.1.18-release.apk",
-    "changelog": "### Perbaikan Koneksi BAKTI OSS Saat SSL-VPN Aktif (v2.1.18)\n- **Bypass Rute & DNS Non-VPN Otomatis untuk `baktioss.id`**: Saat `SSL-VPN` aktif, permintaan ke portal publik `baktioss.id` otomatis memakai jaringan Wi-Fi/Seluler fisik (dengan fallback ke rute default) agar terhindar dari DNS/rute VPN yang melambat.\n- **Pembatalan Socket & Uji Diagnostik Lebih Ringan**: Diagnostik koneksi kini menguji endpoint ringan `/api/login` + `/v1/auth/check` dengan batas 20 detik dan pembatalan call OkHttp yang bersih.",
+    "versionCode": 122,
+    "versionName": "2.1.19",
+    "apkUrl": "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.1.19/BaktiSites-v2.1.19-release.apk",
+    "changelog": "### Datetime Awal Kejadian & Sub-Klasifikasi RCA (v2.1.19)\n- **Pelacakan Datetime Mulai Gangguan pada RCA**: Secara berjenjang mengambil waktu awal gangguan dari **Alarm Aktif NMS → Riwayat Alarm NMS → Power/VSAT (log status, `lastDown`, dan histori metrik 48 jam) → BAKTI OSS**.\n- **Deteksi Awal Degradasi Metrik VSAT & Power**: Menampilkan waktu mulai kejadian spesifik untuk **High Latency (>1200 ms)**, **High Packet Loss**, **Low Tx/Rx Es/No (<6 dB)**, dan **Low Voltage/SOC**, serta sub-klasifikasi RAN (**High VSWR**, **S1 Down**, **CPRI/Optik**, **Clock/GPS**, **Cell Down**, **Overheat**).\n- **Tampilan & Laporan RCA Lebih Lengkap**: Kartu RCA dan ringkasan **Bagikan HD** menampilkan label sub-penyebab serta timestamp mulai kejadian.",
     "forceUpdate": false
 }
