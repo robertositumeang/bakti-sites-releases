@@ -1,8 +1,8 @@
 {
-    "versionCode":  125,
-    "versionName":  "2.2.2",
-    "apkUrl":  "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.2.2/BaktiSites-v2.2.2-release.apk",
-    "sha256":  "7a6e09da3abd2aad0dfc1d29b6eada11dcf11685f4de6796e36e99391f44e99b",
-    "changelog":  "### Pembaruan Bakti Sites v2.2.2\n\n- Logo Baru (Apex Signal Fold — Steel Red): Desain huruf A berlipat modern dengan aksen sinyal merah, lengkap dengan dukungan ikon adaptif dan ikon monokrom Android 13+.\n- Splash Screen Menyatu: Latar gelap graphite menyatu mulus dengan ikon aplikasi tanpa batas kotak, dilengkapi garis lengkung aksen merah dan transisi masuk yang lebih tenang.\n- Perbaikan Ukuran \u0026 Keamanan: Ukuran APK tetap ringan (~27.2 MB) dan seluruh pembaruan sebelumnya (5 menu bawah, VPN pintar, 3 gaya tampilan, peta 4 jenis gratis \u0026 filter gempa KSO) tetap aktif.",
+    "versionCode":  126,
+    "versionName":  "2.2.3",
+    "apkUrl":  "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.2.3/BaktiSites-v2.2.3-release.apk",
+    "sha256":  "b6ba4ac1d0e46507e5756e8cd9203b88a9672caf32ce9c1de902fb348a195399",
+    "changelog":  "### Pembaruan Bakti Sites v2.2.3\n\n- Navigasi 3D Sebenarnya: Kamera otomatis miring 60° searah jalan (course-up) dengan posisi panah penunjuk 3D di bagian bawah layar sehingga jalanan di depan terlihat lebih jauh dan lega.\n- Penunjuk Arah 3D \u0026 Garis Rute Lebih Jelas: Ikon titik biru datar diganti panah navigasi 3D yang berputar mengikuti arah rute, ditambah garis rute lebih tebal dan tanda arah putih di sepanjang jalan.\n- Tampilan Navigasi Lebih Bersih: Tombol Terdekat, Cari, Legend, jam WIB, dan pegangan Layer otomatis disembunyikan saat navigasi aktif, diganti tombol suara dan tombol cepat \u00273D\u0027 untuk memusatkan kembali kamera.\n- Peta Awal Lebih Rapi: Posisi awal peta kini langsung terpusat rapi di area site KSO tanpa miring ke utara, label pegangan kiri menjadi \u0027Layer\u0027, tombol pencarian duplikat dirapikan menjadi pil serasi, tombol bandingkan site dihapus, dan warna ungu bawaan pada kartu rute diganti warna tema aplikasi.",
     "forceUpdate":  false
 }
