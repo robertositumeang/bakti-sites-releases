@@ -1,8 +1,8 @@
 {
-    "versionCode":  124,
-    "versionName":  "2.2.1",
-    "apkUrl":  "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.2.1/BaktiSites-v2.2.1-release.apk",
-    "sha256":  "3248277ddec12fc64f96f522bd28eec71e9d79c77d1d3285b963e4ba3d605d49",
-    "changelog":  "### Pembaruan Bakti Sites v2.2.1\n\n- Auto-Update Lebih Ringan \u0026 Bersih: Ukuran APK dipangkas hampir setengahnya (sekitar 28 MB), otomatis menghapus file unduhan lama setelah update selesai, serta tetap lancar meski VPN aktif.\n- Navigasi 5 Menu Lebih Rapi: Dashboard, Detail Site, Peta (di tengah), Pointing, dan Profil.\n- Header VPN Pintar: Ketuk 1x untuk hubungkan atau putuskan VPN, ketuk 2x untuk membuka pengaturan VPN.\n- 3 Gaya Tampilan Pilihan: Kartu Site 3D (utama), Editorial Bersih tanpa penomoran, dan Banner Melengkung dengan jarak rapat dan simetris.\n- Halaman Profil Baru: Menu alat lapangan (Rangkuman Shift \u0026 AI, Cek RCA, Pointing VSAT), pengaturan keamanan (Kunci Screenshot default nonaktif), dan Tampilan \u0026 Tema di urutan terakhir.\n- Peta Lebih Jelas \u0026 Stabil: Panel kontrol kiri otomatis sembunyi, 4 jenis peta gratis bebas error API key (Satelit, Gelap, Jalan, Medan), super-zoom hingga area atap/BTS, radar hujan otomatis sembunyi saat zoom dekat, dan filter gempa khusus area KSO.\n- Perbaikan Bug \u0026 Keamanan: Perbaikan SSL-VPN sertifikat internal, marker site tidak lagi hilang saat ganti jenis peta, pemuatan Dashboard lebih cepat (cache-first), perbaikan teks \"null\" pada tiket, target SLA konsisten 95%, waktu dikonversi ke WIB, serta perbaikan kontras mode gelap.",
+    "versionCode":  125,
+    "versionName":  "2.2.2",
+    "apkUrl":  "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.2.2/BaktiSites-v2.2.2-release.apk",
+    "sha256":  "7a6e09da3abd2aad0dfc1d29b6eada11dcf11685f4de6796e36e99391f44e99b",
+    "changelog":  "### Pembaruan Bakti Sites v2.2.2\n\n- Logo Baru (Apex Signal Fold — Steel Red): Desain huruf A berlipat modern dengan aksen sinyal merah, lengkap dengan dukungan ikon adaptif dan ikon monokrom Android 13+.\n- Splash Screen Menyatu: Latar gelap graphite menyatu mulus dengan ikon aplikasi tanpa batas kotak, dilengkapi garis lengkung aksen merah dan transisi masuk yang lebih tenang.\n- Perbaikan Ukuran \u0026 Keamanan: Ukuran APK tetap ringan (~27.2 MB) dan seluruh pembaruan sebelumnya (5 menu bawah, VPN pintar, 3 gaya tampilan, peta 4 jenis gratis \u0026 filter gempa KSO) tetap aktif.",
     "forceUpdate":  false
 }
