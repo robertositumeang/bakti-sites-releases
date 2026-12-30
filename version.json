@@ -1,8 +1,8 @@
 {
-    "versionCode":  128,
-    "versionName":  "2.2.5",
-    "apkUrl":  "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.2.5/BaktiSites-v2.2.5-release.apk",
-    "sha256":  "361b81a9aac2613b76333416098bbb8b6f08a9bd8acb706b4ba0fef71bbcbba7",
-    "changelog":  "### Pembaruan Bakti Sites v2.2.5\n\n- Tambah 3 Splash Screen baru sesuai gaya tampilan (Kartu Site 3D, Editorial Bersih, dan Banner Melengkung)\n- Tambah panduan setup awal langkah demi langkah (BAKTI OSS, VPN, dan koneksi Vendor)\n- Tambah animasi transisi halus saat Logout ke halaman Login\n- Rapikan tampilan halaman Peta (Legend ringkas \u0026 sejajar, tombol Layer lebih rapat ke tepi)\n- Perbaikan bug dan peningkatan stabilitas",
+    "versionCode":  129,
+    "versionName":  "2.2.6",
+    "apkUrl":  "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.2.6/BaktiSites-v2.2.6-release.apk",
+    "sha256":  "57f2576f4fd712b5e575a2ad70ebeaea85ef9bfc748d6c53bf2b428fcd680155",
+    "changelog":  "### Pembaruan Bakti Sites v2.2.6\n\n- Tampilan Pengaturan Tema, Keamanan, Update, dan VPN jauh lebih ringkas dan bersih\n- Nama 3 gaya tampilan baru: 3D Flip, Notebook, dan Curve\n- Halaman Pointing lebih ramah lapangan dengan daftar 30+ satelit dalam Dropdown pencarian \u0026 satelit custom\n- Kontrol Peta 2D/3D satu tangan lebih mudah, ikon VSAT 3D khusus mode 3D, dan layer gempa default nonaktif\n- Setup awal kini mendukung input IP:Port langsung tanpa http/https\n- Perbaikan tampilan banner Dashboard Curve dan peningkatan stabilitas",
     "forceUpdate":  false
 }
