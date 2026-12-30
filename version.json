@@ -1,8 +1,8 @@
 {
-    "versionCode":  129,
-    "versionName":  "2.2.6",
-    "apkUrl":  "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.2.6/BaktiSites-v2.2.6-release.apk",
-    "sha256":  "57f2576f4fd712b5e575a2ad70ebeaea85ef9bfc748d6c53bf2b428fcd680155",
-    "changelog":  "### Pembaruan Bakti Sites v2.2.6\n\n- Tampilan Pengaturan Tema, Keamanan, Update, dan VPN jauh lebih ringkas dan bersih\n- Nama 3 gaya tampilan baru: 3D Flip, Notebook, dan Curve\n- Halaman Pointing lebih ramah lapangan dengan daftar 30+ satelit dalam Dropdown pencarian \u0026 satelit custom\n- Kontrol Peta 2D/3D satu tangan lebih mudah, ikon VSAT 3D khusus mode 3D, dan layer gempa default nonaktif\n- Setup awal kini mendukung input IP:Port langsung tanpa http/https\n- Perbaikan tampilan banner Dashboard Curve dan peningkatan stabilitas",
+    "versionCode":  130,
+    "versionName":  "2.2.7",
+    "apkUrl":  "https://github.com/robertositumeang/bakti-sites-releases/releases/download/v2.2.7/BaktiSites-v2.2.7-release.apk",
+    "sha256":  "6e038a90b2771348985dae3b65b62de273adeb40ec0c0251c1e0d121a986bf01",
+    "changelog":  "### Pembaruan Bakti Sites v2.2.7\n\n- Upgrade peta mode Jalan \u0026 Gelap ke vektor OpenFreeMap (tajam hingga zoom maksimal dengan bangunan 3D nyata, tanpa API key)\n- Peta Satelit kini dilengkapi lapisan garis \u0026 nama jalan serta batas overzoom aman\n- Tambah tombol Google Maps di kartu detail site untuk cek foto atap rumah \u0026 Street View\n- Perbaikan refresh radar hujan dan peningkatan stabilitas",
     "forceUpdate":  false
 }
